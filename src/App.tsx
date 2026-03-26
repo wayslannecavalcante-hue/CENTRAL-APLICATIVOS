@@ -3,8 +3,13 @@ import React from 'react';
 const tools = [
   {
     titleWhite: "CALCULADORA TRÁFEGO",
-    titleCyan: "LOJA DE VEÍCULOS",
-    url: "https://calculadoratrafego.netlify.app/"
+    titleCyan: "LOJA DE VEICULOS",
+    url: "https://calculadora-trafego-five.vercel.app/"
+  },
+  {
+    titleWhite: "CALCULADORA TRÁFEGO",
+    titleCyan: "PROTEÇÃO VEICULAR",
+    url: "https://calculadora-prote-o.vercel.app/"
   },
   {
     titleWhite: "CALCULADORA",
@@ -19,7 +24,7 @@ const tools = [
   {
     titleWhite: "CALCULADORA",
     titleCyan: "SQUAD",
-    url: "https://calculadorasquad.netlify.app/"
+    url: "https://calculadora-squad-athena.vercel.app/"
   },
   {
     titleWhite: "VENDA",
@@ -50,6 +55,11 @@ const tools = [
     titleWhite: "PROPOSTA",
     titleCyan: "NOVA ERA",
     url: "https://proposta.aegmedia.com.br/veiculos-l-compacta/"
+  },
+  {
+    titleWhite: "ORACULO",
+    titleCyan: "",
+    url: "https://oraculo-alpha.vercel.app/"
   }
 ];
 
